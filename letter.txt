@@ -1,0 +1,26 @@
+Dear [Customer Name],
+
+I hope this message finds you well. Our records indicate that the payment for Invoice [Invoice Number], dated [Invoice Date], in the amount of [Amount Due], is currently past due. According to our terms, payment was expected by [Due Date].
+
+We kindly request that you remit payment at your earliest convenience. Prompt settlement of this invoice will help us continue providing you with the quality service/products you expect.
+
+Please find the invoice details below for your reference:
+
+Invoice Number: [Invoice Number]
+
+Invoice Date: [Invoice Date]
+
+Amount Due: [Amount Due]
+
+Due Date: [Due Date]
+
+Payment can be made via [list payment methods, e.g., bank transfer, check, online portal]. If you have already sent payment, please disregard this notice.
+
+Should you have any questions or require assistance, feel free to contact us at [Phone Number] or [Email Address]. We appreciate your prompt attention to this matter.
+
+Thank you for your cooperation.
+
+Sincerely,
+[Your Name]
+[Your Title]
+[Your Company Name]
